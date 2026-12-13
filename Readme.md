@@ -20,8 +20,8 @@ Month-over-Month Growth, High-Risk Transactions.
 - December has 1 day of data and is excluded from the growth analysis.
 
 ## Dashboards
-![Power BI](screenshots/powerbi_dashboard.png)
-![Excel](screenshots/excel_dashboard.png)
+![Power BI](Screenshots/Powerbi_dashboard.png)
+![Excel](Screenshots/Excel_dashboard.png)
 
 ## Files
 - /sql: all KPI queries
